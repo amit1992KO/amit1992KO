@@ -1,4 +1,4 @@
-## Amit Kolton
+
 
 I work on how AI can become a reliable, accountable part of how people and organizations
 work: keeping context where it belongs, holding agents to the goal they were given, and
