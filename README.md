@@ -9,8 +9,6 @@ workaround stopped being enough. These projects are built with AI coding agents,
 Claude Code and Codex, as working partners. How to make that kind of work dependable is
 the subject of the two flagship projects below.
 
-**Now building:** [Asymmetry](https://www.amtry.app), a Mac app that brings what your company already knows into the apps where your team works. Early access for startup teams.
-
 ---
 
 ### Selected built projects
