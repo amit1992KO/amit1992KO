@@ -13,6 +13,22 @@ the subject of the two flagship projects below.
 
 ### Selected built projects
 
+#### [Agent Quality Skills](https://github.com/amit1992KO/agent-quality-skills): from a business goal to proof that an AI agent helped
+
+An agent's test score went up. Is that progress or luck? Did something that worked yesterday
+break? And will it help the business at all? These six skills for Claude Code and Codex work
+through those questions with you, in plain words.
+
+- A business goal becomes checks for the agent, plus the limits it must never break.
+- Two versions are compared on the same cases, and a better average can't hide a group that
+  got worse.
+- A trial is planned before it starts. Then the tool says whether the business number moved,
+  and whether the agent was the likely cause.
+
+"Can't tell yet" is one of its answers, and simulations show how often each verdict is wrong.
+The worked examples use invented businesses, so there is no published result from a live one
+yet. Version 0.2, MIT.
+
 #### [Counterfoil](https://github.com/amit1992KO/counterfoil): project continuity and context provenance for AI coding sessions
 
 It started as an operational problem. I was working for several clients at once on the same
